@@ -34,7 +34,12 @@ jobs:
           fi
           KC="$RUNNER_TEMP/sign.keychain-db"
           PW="$(uuidgen)"
-          echo "$SIGNING_P12_BASE64" | base64 --decode > "$RUNNER_TEMP/id.p12"
+          # tolerate spaces / line breaks that sneak in when the secret is pasted
+          printf '%s' "$SIGNING_P12_BASE64" | tr -d ' \r\n' | base64 --decode > "$RUNNER_TEMP/id.p12" || {
+            echo "::error::SIGNING_P12_BASE64 is not valid base64. Re-add the secret from ~/ShakeDock-signing/SIGNING_P12_BASE64.txt (use: pbcopy < that file)."
+            exit 1
+          }
+          [ -s "$RUNNER_TEMP/id.p12" ] || { echo "::error::SIGNING_P12_BASE64 is empty."; exit 1; }
           security create-keychain -p "$PW" "$KC"
           security set-keychain-settings -lut 21600 "$KC"
           security unlock-keychain -p "$PW" "$KC"
