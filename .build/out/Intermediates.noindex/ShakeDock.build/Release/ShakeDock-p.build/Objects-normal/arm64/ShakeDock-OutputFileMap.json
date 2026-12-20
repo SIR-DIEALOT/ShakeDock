@@ -1,0 +1,186 @@
+{
+  "" : {
+    "const-values" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/ShakeDock-primary.swiftconstvalues",
+    "dependencies" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/ShakeDock-primary.d",
+    "diagnostics" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/ShakeDock-primary.dia",
+    "emit-module-dependencies" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/ShakeDock-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/ShakeDock-primary-emit-module.dia",
+    "pch" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/ShakeDock-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/ShakeDock-primary.swiftdeps"
+  },
+  "/Users/aarush/Downloads/ShakeDock/Sources/ShakeDock/AppDelegate.swift" : {
+    "index-unit-output-path" : "/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/AppDelegate.o",
+    "llvm-bc" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/AppDelegate.bc",
+    "object" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/AppDelegate.o"
+  },
+  "/Users/aarush/Downloads/ShakeDock/Sources/ShakeDock/AppHost.swift" : {
+    "index-unit-output-path" : "/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/AppHost.o",
+    "llvm-bc" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/AppHost.bc",
+    "object" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/AppHost.o"
+  },
+  "/Users/aarush/Downloads/ShakeDock/Sources/ShakeDock/AppState.swift" : {
+    "index-unit-output-path" : "/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/AppState.o",
+    "llvm-bc" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/AppState.bc",
+    "object" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/AppState.o"
+  },
+  "/Users/aarush/Downloads/ShakeDock/Sources/ShakeDock/AutoClicker.swift" : {
+    "index-unit-output-path" : "/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/AutoClicker.o",
+    "llvm-bc" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/AutoClicker.bc",
+    "object" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/AutoClicker.o"
+  },
+  "/Users/aarush/Downloads/ShakeDock/Sources/ShakeDock/AutoClickerSettings.swift" : {
+    "index-unit-output-path" : "/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/AutoClickerSettings.o",
+    "llvm-bc" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/AutoClickerSettings.bc",
+    "object" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/AutoClickerSettings.o"
+  },
+  "/Users/aarush/Downloads/ShakeDock/Sources/ShakeDock/Calculator.swift" : {
+    "index-unit-output-path" : "/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/Calculator.o",
+    "llvm-bc" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/Calculator.bc",
+    "object" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/Calculator.o"
+  },
+  "/Users/aarush/Downloads/ShakeDock/Sources/ShakeDock/Converter.swift" : {
+    "index-unit-output-path" : "/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/Converter.o",
+    "llvm-bc" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/Converter.bc",
+    "object" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/Converter.o"
+  },
+  "/Users/aarush/Downloads/ShakeDock/Sources/ShakeDock/DynamicRings.swift" : {
+    "index-unit-output-path" : "/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/DynamicRings.o",
+    "llvm-bc" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/DynamicRings.bc",
+    "object" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/DynamicRings.o"
+  },
+  "/Users/aarush/Downloads/ShakeDock/Sources/ShakeDock/ExtraTabs.swift" : {
+    "index-unit-output-path" : "/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/ExtraTabs.o",
+    "llvm-bc" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/ExtraTabs.bc",
+    "object" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/ExtraTabs.o"
+  },
+  "/Users/aarush/Downloads/ShakeDock/Sources/ShakeDock/Gestures.swift" : {
+    "index-unit-output-path" : "/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/Gestures.o",
+    "llvm-bc" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/Gestures.bc",
+    "object" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/Gestures.o"
+  },
+  "/Users/aarush/Downloads/ShakeDock/Sources/ShakeDock/Hotkeys.swift" : {
+    "index-unit-output-path" : "/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/Hotkeys.o",
+    "llvm-bc" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/Hotkeys.bc",
+    "object" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/Hotkeys.o"
+  },
+  "/Users/aarush/Downloads/ShakeDock/Sources/ShakeDock/KeyMouse.swift" : {
+    "index-unit-output-path" : "/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/KeyMouse.o",
+    "llvm-bc" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/KeyMouse.bc",
+    "object" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/KeyMouse.o"
+  },
+  "/Users/aarush/Downloads/ShakeDock/Sources/ShakeDock/MenuConfig.swift" : {
+    "index-unit-output-path" : "/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/MenuConfig.o",
+    "llvm-bc" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/MenuConfig.bc",
+    "object" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/MenuConfig.o"
+  },
+  "/Users/aarush/Downloads/ShakeDock/Sources/ShakeDock/Motion.swift" : {
+    "index-unit-output-path" : "/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/Motion.o",
+    "llvm-bc" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/Motion.bc",
+    "object" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/Motion.o"
+  },
+  "/Users/aarush/Downloads/ShakeDock/Sources/ShakeDock/MusicLibrary.swift" : {
+    "index-unit-output-path" : "/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/MusicLibrary.o",
+    "llvm-bc" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/MusicLibrary.bc",
+    "object" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/MusicLibrary.o"
+  },
+  "/Users/aarush/Downloads/ShakeDock/Sources/ShakeDock/Panel.swift" : {
+    "index-unit-output-path" : "/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/Panel.o",
+    "llvm-bc" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/Panel.bc",
+    "object" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/Panel.o"
+  },
+  "/Users/aarush/Downloads/ShakeDock/Sources/ShakeDock/Pomodoro.swift" : {
+    "index-unit-output-path" : "/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/Pomodoro.o",
+    "llvm-bc" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/Pomodoro.bc",
+    "object" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/Pomodoro.o"
+  },
+  "/Users/aarush/Downloads/ShakeDock/Sources/ShakeDock/RadialModel.swift" : {
+    "index-unit-output-path" : "/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/RadialModel.o",
+    "llvm-bc" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/RadialModel.bc",
+    "object" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/RadialModel.o"
+  },
+  "/Users/aarush/Downloads/ShakeDock/Sources/ShakeDock/RadialView.swift" : {
+    "index-unit-output-path" : "/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/RadialView.o",
+    "llvm-bc" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/RadialView.bc",
+    "object" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/RadialView.o"
+  },
+  "/Users/aarush/Downloads/ShakeDock/Sources/ShakeDock/RingPreview.swift" : {
+    "index-unit-output-path" : "/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/RingPreview.o",
+    "llvm-bc" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/RingPreview.bc",
+    "object" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/RingPreview.o"
+  },
+  "/Users/aarush/Downloads/ShakeDock/Sources/ShakeDock/Search.swift" : {
+    "index-unit-output-path" : "/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/Search.o",
+    "llvm-bc" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/Search.bc",
+    "object" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/Search.o"
+  },
+  "/Users/aarush/Downloads/ShakeDock/Sources/ShakeDock/SettingsExtra.swift" : {
+    "index-unit-output-path" : "/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/SettingsExtra.o",
+    "llvm-bc" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/SettingsExtra.bc",
+    "object" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/SettingsExtra.o"
+  },
+  "/Users/aarush/Downloads/ShakeDock/Sources/ShakeDock/SettingsUI.swift" : {
+    "index-unit-output-path" : "/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/SettingsUI.o",
+    "llvm-bc" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/SettingsUI.bc",
+    "object" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/SettingsUI.o"
+  },
+  "/Users/aarush/Downloads/ShakeDock/Sources/ShakeDock/SettingsView.swift" : {
+    "index-unit-output-path" : "/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/SettingsView.o",
+    "llvm-bc" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/SettingsView.bc",
+    "object" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/SettingsView.o"
+  },
+  "/Users/aarush/Downloads/ShakeDock/Sources/ShakeDock/ShakeDetector.swift" : {
+    "index-unit-output-path" : "/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/ShakeDetector.o",
+    "llvm-bc" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/ShakeDetector.bc",
+    "object" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/ShakeDetector.o"
+  },
+  "/Users/aarush/Downloads/ShakeDock/Sources/ShakeDock/SystemControls.swift" : {
+    "index-unit-output-path" : "/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/SystemControls.o",
+    "llvm-bc" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/SystemControls.bc",
+    "object" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/SystemControls.o"
+  },
+  "/Users/aarush/Downloads/ShakeDock/Sources/ShakeDock/TextActions.swift" : {
+    "index-unit-output-path" : "/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/TextActions.o",
+    "llvm-bc" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/TextActions.bc",
+    "object" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/TextActions.o"
+  },
+  "/Users/aarush/Downloads/ShakeDock/Sources/ShakeDock/TimeZoneTool.swift" : {
+    "index-unit-output-path" : "/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/TimeZoneTool.o",
+    "llvm-bc" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/TimeZoneTool.bc",
+    "object" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/TimeZoneTool.o"
+  },
+  "/Users/aarush/Downloads/ShakeDock/Sources/ShakeDock/Toast.swift" : {
+    "index-unit-output-path" : "/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/Toast.o",
+    "llvm-bc" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/Toast.bc",
+    "object" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/Toast.o"
+  },
+  "/Users/aarush/Downloads/ShakeDock/Sources/ShakeDock/Tools.swift" : {
+    "index-unit-output-path" : "/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/Tools.o",
+    "llvm-bc" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/Tools.bc",
+    "object" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/Tools.o"
+  },
+  "/Users/aarush/Downloads/ShakeDock/Sources/ShakeDock/TrayDrag.swift" : {
+    "index-unit-output-path" : "/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/TrayDrag.o",
+    "llvm-bc" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/TrayDrag.bc",
+    "object" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/TrayDrag.o"
+  },
+  "/Users/aarush/Downloads/ShakeDock/Sources/ShakeDock/TrayStore.swift" : {
+    "index-unit-output-path" : "/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/TrayStore.o",
+    "llvm-bc" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/TrayStore.bc",
+    "object" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/TrayStore.o"
+  },
+  "/Users/aarush/Downloads/ShakeDock/Sources/ShakeDock/Updater.swift" : {
+    "index-unit-output-path" : "/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/Updater.o",
+    "llvm-bc" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/Updater.bc",
+    "object" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/Updater.o"
+  },
+  "/Users/aarush/Downloads/ShakeDock/Sources/ShakeDock/Views.swift" : {
+    "index-unit-output-path" : "/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/Views.o",
+    "llvm-bc" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/Views.bc",
+    "object" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/Views.o"
+  },
+  "/Users/aarush/Downloads/ShakeDock/Sources/ShakeDock/main.swift" : {
+    "index-unit-output-path" : "/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/main.o",
+    "llvm-bc" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/main.bc",
+    "object" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Release/ShakeDock-p.build/Objects-normal/arm64/main.o"
+  }
+}

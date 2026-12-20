@@ -1,0 +1,4 @@
+Target dependency graph (2 targets)
+Target 'AllExcludingTests' in project 'Aggregate'
+➜ Explicit dependency on target 'ShakeDock-product' in project 'ShakeDock'
+Target 'ShakeDock-product' in project 'ShakeDock' (no dependencies)

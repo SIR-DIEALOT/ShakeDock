@@ -1,0 +1,59 @@
+name: release
+
+# Publishing an update:  git tag v1.1.0 && git push origin v1.1.0
+# This builds the app, makes the DMG and attaches it to a new GitHub Release.
+# Running copies of ShakeDock find that release and offer to install it.
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Stamp version and update repository
+        run: |
+          VERSION="${GITHUB_REF_NAME#v}"
+          plutil -replace CFBundleShortVersionString -string "$VERSION" Info.plist
+          plutil -replace CFBundleVersion -string "$GITHUB_RUN_NUMBER" Info.plist
+          plutil -insert ShakeDockUpdateRepo -string "$GITHUB_REPOSITORY" Info.plist
+
+      - name: Import signing certificate
+        env:
+          SIGNING_P12_BASE64: ${{ secrets.SIGNING_P12_BASE64 }}
+          SIGNING_P12_PASSWORD: ${{ secrets.SIGNING_P12_PASSWORD }}
+        run: |
+          if [ -z "$SIGNING_P12_BASE64" ]; then
+            echo "::warning::No SIGNING_P12_BASE64 secret. The app will be signed ad hoc, and every update will make macOS ask for permissions again."
+            exit 0
+          fi
+          KC="$RUNNER_TEMP/sign.keychain-db"
+          PW="$(uuidgen)"
+          echo "$SIGNING_P12_BASE64" | base64 --decode > "$RUNNER_TEMP/id.p12"
+          security create-keychain -p "$PW" "$KC"
+          security set-keychain-settings -lut 21600 "$KC"
+          security unlock-keychain -p "$PW" "$KC"
+          security import "$RUNNER_TEMP/id.p12" -k "$KC" -P "$SIGNING_P12_PASSWORD" -T /usr/bin/codesign
+          security set-key-partition-list -S apple-tool:,apple: -s -k "$PW" "$KC"
+          security list-keychains -d user -s "$KC" $(security list-keychains -d user | tr -d '"')
+          rm -f "$RUNNER_TEMP/id.p12"
+
+      - name: Build
+        run: ./build.sh
+
+      - name: Make DMG
+        run: scripts/make-dmg.sh
+
+      - name: Publish release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          VERSION="${GITHUB_REF_NAME#v}"
+          gh release create "$GITHUB_REF_NAME" \
+            "build/ShakeDock-$VERSION.dmg" "build/ShakeDock-$VERSION.dmg.sha256" \
+            --title "ShakeDock $VERSION" --generate-notes

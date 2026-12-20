@@ -1,0 +1,44 @@
+{
+  "/Users/aarush/Downloads/ShakeDock/Sources/ShakeDock/Converter.swift" : {
+    "const-values" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Debug/ShakeDock-p.build/Objects-normal/arm64/Converter.swiftconstvalues",
+    "dependencies" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Debug/ShakeDock-p.build/Objects-normal/arm64/Converter.d",
+    "diagnostics" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Debug/ShakeDock-p.build/Objects-normal/arm64/Converter.dia",
+    "object" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Debug/ShakeDock-p.build/Objects-normal/arm64/Converter.o",
+    "swift-dependencies" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Debug/ShakeDock-p.build/Objects-normal/arm64/Converter.swiftdeps"
+  },
+  "/Users/aarush/Downloads/ShakeDock/Sources/ShakeDock/DynamicRings.swift" : {
+    "const-values" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Debug/ShakeDock-p.build/Objects-normal/arm64/DynamicRings.swiftconstvalues",
+    "dependencies" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Debug/ShakeDock-p.build/Objects-normal/arm64/DynamicRings.d",
+    "diagnostics" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Debug/ShakeDock-p.build/Objects-normal/arm64/DynamicRings.dia",
+    "object" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Debug/ShakeDock-p.build/Objects-normal/arm64/DynamicRings.o",
+    "swift-dependencies" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Debug/ShakeDock-p.build/Objects-normal/arm64/DynamicRings.swiftdeps"
+  },
+  "/Users/aarush/Downloads/ShakeDock/Sources/ShakeDock/ExtraTabs.swift" : {
+    "const-values" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Debug/ShakeDock-p.build/Objects-normal/arm64/ExtraTabs.swiftconstvalues",
+    "dependencies" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Debug/ShakeDock-p.build/Objects-normal/arm64/ExtraTabs.d",
+    "diagnostics" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Debug/ShakeDock-p.build/Objects-normal/arm64/ExtraTabs.dia",
+    "object" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Debug/ShakeDock-p.build/Objects-normal/arm64/ExtraTabs.o",
+    "swift-dependencies" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Debug/ShakeDock-p.build/Objects-normal/arm64/ExtraTabs.swiftdeps"
+  },
+  "/Users/aarush/Downloads/ShakeDock/Sources/ShakeDock/Gestures.swift" : {
+    "const-values" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Debug/ShakeDock-p.build/Objects-normal/arm64/Gestures.swiftconstvalues",
+    "dependencies" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Debug/ShakeDock-p.build/Objects-normal/arm64/Gestures.d",
+    "diagnostics" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Debug/ShakeDock-p.build/Objects-normal/arm64/Gestures.dia",
+    "object" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Debug/ShakeDock-p.build/Objects-normal/arm64/Gestures.o",
+    "swift-dependencies" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Debug/ShakeDock-p.build/Objects-normal/arm64/Gestures.swiftdeps"
+  },
+  "/Users/aarush/Downloads/ShakeDock/Sources/ShakeDock/Hotkeys.swift" : {
+    "const-values" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Debug/ShakeDock-p.build/Objects-normal/arm64/Hotkeys.swiftconstvalues",
+    "dependencies" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Debug/ShakeDock-p.build/Objects-normal/arm64/Hotkeys.d",
+    "diagnostics" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Debug/ShakeDock-p.build/Objects-normal/arm64/Hotkeys.dia",
+    "object" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Debug/ShakeDock-p.build/Objects-normal/arm64/Hotkeys.o",
+    "swift-dependencies" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Debug/ShakeDock-p.build/Objects-normal/arm64/Hotkeys.swiftdeps"
+  },
+  "/Users/aarush/Downloads/ShakeDock/Sources/ShakeDock/KeyMouse.swift" : {
+    "const-values" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Debug/ShakeDock-p.build/Objects-normal/arm64/KeyMouse.swiftconstvalues",
+    "dependencies" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Debug/ShakeDock-p.build/Objects-normal/arm64/KeyMouse.d",
+    "diagnostics" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Debug/ShakeDock-p.build/Objects-normal/arm64/KeyMouse.dia",
+    "object" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Debug/ShakeDock-p.build/Objects-normal/arm64/KeyMouse.o",
+    "swift-dependencies" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Debug/ShakeDock-p.build/Objects-normal/arm64/KeyMouse.swiftdeps"
+  }
+}

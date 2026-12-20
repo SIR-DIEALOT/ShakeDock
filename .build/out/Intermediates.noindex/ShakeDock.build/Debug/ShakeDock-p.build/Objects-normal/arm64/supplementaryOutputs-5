@@ -1,0 +1,44 @@
+{
+  "/Users/aarush/Downloads/ShakeDock/Sources/ShakeDock/ShakeDetector.swift" : {
+    "const-values" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Debug/ShakeDock-p.build/Objects-normal/arm64/ShakeDetector.swiftconstvalues",
+    "dependencies" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Debug/ShakeDock-p.build/Objects-normal/arm64/ShakeDetector.d",
+    "diagnostics" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Debug/ShakeDock-p.build/Objects-normal/arm64/ShakeDetector.dia",
+    "object" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Debug/ShakeDock-p.build/Objects-normal/arm64/ShakeDetector.o",
+    "swift-dependencies" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Debug/ShakeDock-p.build/Objects-normal/arm64/ShakeDetector.swiftdeps"
+  },
+  "/Users/aarush/Downloads/ShakeDock/Sources/ShakeDock/SystemControls.swift" : {
+    "const-values" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Debug/ShakeDock-p.build/Objects-normal/arm64/SystemControls.swiftconstvalues",
+    "dependencies" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Debug/ShakeDock-p.build/Objects-normal/arm64/SystemControls.d",
+    "diagnostics" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Debug/ShakeDock-p.build/Objects-normal/arm64/SystemControls.dia",
+    "object" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Debug/ShakeDock-p.build/Objects-normal/arm64/SystemControls.o",
+    "swift-dependencies" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Debug/ShakeDock-p.build/Objects-normal/arm64/SystemControls.swiftdeps"
+  },
+  "/Users/aarush/Downloads/ShakeDock/Sources/ShakeDock/TextActions.swift" : {
+    "const-values" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Debug/ShakeDock-p.build/Objects-normal/arm64/TextActions.swiftconstvalues",
+    "dependencies" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Debug/ShakeDock-p.build/Objects-normal/arm64/TextActions.d",
+    "diagnostics" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Debug/ShakeDock-p.build/Objects-normal/arm64/TextActions.dia",
+    "object" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Debug/ShakeDock-p.build/Objects-normal/arm64/TextActions.o",
+    "swift-dependencies" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Debug/ShakeDock-p.build/Objects-normal/arm64/TextActions.swiftdeps"
+  },
+  "/Users/aarush/Downloads/ShakeDock/Sources/ShakeDock/TimeZoneTool.swift" : {
+    "const-values" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Debug/ShakeDock-p.build/Objects-normal/arm64/TimeZoneTool.swiftconstvalues",
+    "dependencies" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Debug/ShakeDock-p.build/Objects-normal/arm64/TimeZoneTool.d",
+    "diagnostics" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Debug/ShakeDock-p.build/Objects-normal/arm64/TimeZoneTool.dia",
+    "object" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Debug/ShakeDock-p.build/Objects-normal/arm64/TimeZoneTool.o",
+    "swift-dependencies" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Debug/ShakeDock-p.build/Objects-normal/arm64/TimeZoneTool.swiftdeps"
+  },
+  "/Users/aarush/Downloads/ShakeDock/Sources/ShakeDock/Toast.swift" : {
+    "const-values" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Debug/ShakeDock-p.build/Objects-normal/arm64/Toast.swiftconstvalues",
+    "dependencies" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Debug/ShakeDock-p.build/Objects-normal/arm64/Toast.d",
+    "diagnostics" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Debug/ShakeDock-p.build/Objects-normal/arm64/Toast.dia",
+    "object" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Debug/ShakeDock-p.build/Objects-normal/arm64/Toast.o",
+    "swift-dependencies" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Debug/ShakeDock-p.build/Objects-normal/arm64/Toast.swiftdeps"
+  },
+  "/Users/aarush/Downloads/ShakeDock/Sources/ShakeDock/Tools.swift" : {
+    "const-values" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Debug/ShakeDock-p.build/Objects-normal/arm64/Tools.swiftconstvalues",
+    "dependencies" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Debug/ShakeDock-p.build/Objects-normal/arm64/Tools.d",
+    "diagnostics" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Debug/ShakeDock-p.build/Objects-normal/arm64/Tools.dia",
+    "object" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Debug/ShakeDock-p.build/Objects-normal/arm64/Tools.o",
+    "swift-dependencies" : "/Users/aarush/Downloads/ShakeDock/.build/out/Intermediates.noindex/ShakeDock.build/Debug/ShakeDock-p.build/Objects-normal/arm64/Tools.swiftdeps"
+  }
+}
