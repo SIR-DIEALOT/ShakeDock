@@ -44,7 +44,7 @@ struct ToastView: View {
         }
         .padding(12)
         .frame(width: 320, height: 76, alignment: .leading)
-        .background(RoundedRectangle(cornerRadius: 18, style: .continuous).fill(.regularMaterial))
+        .glass(RoundedRectangle(cornerRadius: 22, style: .continuous))
         .scaleEffect(shown ? 1 : 0.88)
         .animation(Motion.spring(0.4), value: shown)
         .onChange(of: m.pulse) { _ in
